@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Launch F1 Tool" type="CompoundRunConfigurationType">
+    <toRun name="Backend Server" type="NodeJSConfigurationType" />
+    <toRun name="Frontend Dashboard" type="js.build_tools.npm" />
+    <method v="2" />
+  </configuration>
+</component>

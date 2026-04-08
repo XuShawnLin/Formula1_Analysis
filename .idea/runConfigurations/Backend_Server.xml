@@ -1,0 +1,5 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Backend Server" type="NodeJSConfigurationType" working-dir="$PROJECT_DIR$/backend">
+    <method v="2" />
+  </configuration>
+</component>

@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*,
+*::before,
+*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    background-color: #080C14;
+    color: #F0F4FF;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+#root { width: 100%; min-height: 100vh; }
+
+/* ── Scrollbar ────────────────────────────────────── */
+::-webkit-scrollbar              { width: 5px; height: 5px; }
+::-webkit-scrollbar-track        { background: #080C14; }
+::-webkit-scrollbar-thumb        { background: #1E2D4A; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover  { background: #2D4470; }
+
+/* ── Recharts overrides ──────────────────────────── */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical   line {
+    stroke: rgba(255,255,255,0.06) !important;
+}
+
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+    background:    #1A243A !important;
+    border:        1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 8px !important;
+    box-shadow:    0 8px 32px rgba(0,0,0,0.5) !important;
+    padding:       8px 12px !important;
+}
+
+.recharts-legend-item-text {
+    color:       #7B8AB0 !important;
+    font-size:   0.78rem !important;
+    font-weight: 600 !important;
+}
+
+.recharts-brush-slide {
+    fill: rgba(255,255,255,0.04) !important;
+}
+
+.recharts-brush-traveller rect {
+    fill: #E8002D !important;
+}
+
+.recharts-text.recharts-label {
+    fill:           #7B8AB0 !important;
+    font-size:      0.68rem !important;
+    font-weight:    700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.recharts-polar-angle-axis-tick-value,
+.recharts-polar-radius-axis-tick-value {
+    fill:        #7B8AB0 !important;
+    font-size:   0.7rem !important;
+    font-weight: 600 !important;
+}
+
+/* ── Page animations ─────────────────────────────── */
+@keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0);    }
+}
+
+.page-enter { animation: fadeSlideUp 0.28s ease both; }
+
+/* ── Stat card hover ─────────────────────────────── */
+.stat-card {
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.stat-card:hover {
+    transform:  translateY(-2px);
+    box-shadow: 0 8px 28px rgba(0,0,0,0.45) !important;
+}
+
+/* ── Tire compound circles ───────────────────────── */
+.tire-chip {
+    display:         inline-flex;
+    align-items:     center;
+    justify-content: center;
+    width:           22px;
+    height:          22px;
+    border-radius:   50%;
+    font-size:       0.62rem;
+    font-weight:     900;
+}
+.tire-S { background-color: #E8002D; color: #fff; }
+.tire-M { background-color: #F59E0B; color: #000; }
+.tire-H { background-color: #E2E8F0; color: #000; }
+.tire-I { background-color: #22C55E; color: #fff; }
+.tire-W { background-color: #3B82F6; color: #fff; }
